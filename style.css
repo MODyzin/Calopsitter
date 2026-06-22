@@ -1,0 +1,1129 @@
+body{
+	font-family: "Indie Flower", cursive;
+	font-size: 30px;
+	background-color: lightyellow;
+}
+
+.titulo-principal {
+	padding-left: 20px;
+	margin: 0;
+	background: transparent;
+	width: auto;
+	white-space: nowrap;
+}
+
+/* MENU */
+
+#menu-toggle, 
+.menu-icon {
+	display: none;
+}
+
+.naveg {
+	position: static;
+	top: -15px;
+	flex-direction: row;
+	right: 0px;
+    margin: 0;
+    padding: 0;
+}
+
+.naveg li{
+	display: inline-flex;
+	margin: 0 0 0 12px;
+}
+
+.naveg a{
+	text-transform: uppercase;
+	color: black;
+	font-weight: bold;
+	font-size: 25px;
+	text-decoration: none;
+	padding:5px 10px;
+	border: 2px solid #333;
+    border-radius: 20px;
+    border-color: green;
+    background-color: lightgreen;
+    transition: 0.6s;
+}
+
+.naveg a:hover {
+    background-color: darkgreen; 
+    color: white;               
+    transform: scale(0.9);      
+    border-color: black;        
+}
+
+.caixa {
+	position: relative;
+	width: 100%;
+	margin: 0 auto;
+}
+
+/* MENU DROPDOWN */
+
+.dropdown{
+	position: relative;
+}
+
+.submenu{
+	display: none;
+	position: absolute;
+	top: 45px;
+	left: 0;
+	background: #b6ff9c;
+	border: 2px solid #27750d;
+	border-radius: 15px;
+	padding: 10px;
+	list-style: none;
+	z-index: 1000;
+	min-width: 200px;
+}
+
+.dropdown:hover .submenu{
+	display: block;
+}
+
+.submenu li{
+	display: block;
+	margin: 10px 0;
+}
+.submenu a{
+	display: block;
+	text-align: center;
+}
+
+/* IMAGENS - HOME*/
+
+#banner{
+	width: 100%;
+	filter: saturate(110%) brightness(103%);
+	transition: 400ms;
+}
+
+#banner:hover{
+	filter: saturate(120%) brightness(108%);
+}
+
+.principal {
+	background: lightgreen;
+	padding: 30px;
+}
+
+.titulo-centralizado {
+	text-align: center;
+}
+
+h1{ 
+	background: #265732;
+	color: lightgreen;
+	font-size: 50px;
+	font-weight: bold;
+	width: auto;
+	margin: 0;
+}
+
+p{ 
+	text-align: center; 	
+}
+
+i{
+	color:darkgreen;
+}
+
+b{
+	color:red;
+}
+
+p i b{
+	font-size: 25px;
+	color:red;
+}
+
+#atencao {
+	font-size: 20px;
+	color: red;
+}
+
+/*INDEX*/
+.listas{
+	background: lightyellow;
+	padding: 20px;
+}
+
+.ul-listas {
+	display: inline-block;
+	vertical-align: top;
+	width: 20%;
+	margin-right: 15%;
+}
+
+.itens {
+	font-style: italic;
+}
+
+footer {
+	text-align: center;
+	background: url("logofooter.png");
+	padding: 40px;
+}
+
+.timeline{
+	width: 100%;
+	max-width: 700px;
+	margin: 0 auto;
+	text-align: center;
+	padding: 10px;
+}
+
+.timeline p{
+	background: #f8fff1;
+	border: 2px solid #27750d;
+	border-radius: 12px;
+	padding: 10px;
+	margin-bottom: 10px;
+}
+
+body.home{
+	background: linear-gradient(135deg, #fff9d6, #d8ffd1);
+}
+
+/* HEADER DO INDEX */
+.home-header{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #265732;
+	padding: 15px 20px;
+}
+
+/* TÍTULO */
+.home-title{
+	background: linear-gradient(90deg, #265732, #1f4a2d);
+	color: rgba(144, 238, 144, 0.95);
+	text-align: center;
+	font-size: 55px;
+	padding: 20px;
+	text-shadow: 3px 3px 5px rgba(0,0,0,0.35);
+	letter-spacing: 2px;
+	box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* HERO */
+.home-hero{
+	width: 90%;
+	max-width: 1100px;
+	margin: 30px auto;
+	background: rgba(255,255,255,0.85);
+	backdrop-filter: blur(4px);
+	padding: 40px;
+	border-radius: 25px;
+	box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+	border: 2px solid #d6f5c9;
+}
+
+.home-hero h2{
+	text-align: center;
+	font-size: 42px;
+	margin-bottom: 25px;
+	color: #1f4a2d;
+}
+
+/* PARÁGRAFOS MAIS RESPIRADOS */
+.home-hero p{
+	text-align: center;
+	line-height: 1.6;
+	margin-bottom: 12px;
+}
+
+/* ALERTA */
+.home-alerta{
+	background: #ffe6e6;
+	border: 2px solid #ff4d4d;
+	padding: 14px;
+	border-radius: 15px;
+	max-width: 700px;
+	margin: 25px auto;
+	font-weight: bold;
+}
+
+/* CARD PADRÃO */
+.home-card{
+	width: 90%;
+	max-width: 1100px;
+	margin: 25px auto;
+	background: linear-gradient(180deg, #b6ff9c, #a6f58c);
+	padding: 30px;
+	border-radius: 22px;
+	box-shadow:
+		0 8px 20px rgba(0,0,0,0.10),
+		-3px -3px 8px rgba(255,255,150,0.3);
+	border: 2px solid #27750d;
+}
+
+/* TÍTULOS DOS CARDS */
+.home-card h2{
+	text-align: center;
+	margin-bottom: 20px;
+	color: #1f4a2d;
+}
+
+/* LISTA CENTRALIZADA MELHOR */
+.home-card ul{
+	max-width: 700px;
+	margin: 0 auto;
+	padding-left: 25px;
+	font-size: 26px;
+}
+
+/* TIMELINE */
+.home-timeline{
+	width: 90%;
+	max-width: 1100px;
+	margin: 30px auto;
+	display: flex;
+	gap: 30px;
+	align-items: center;
+	justify-content: space-between;
+	background: #fffdf0;
+	padding: 30px;
+	border-radius: 25px;
+	box-shadow:
+		0 6px 15px rgba(0,0,0,0.08),
+		inset 0 0 20px rgba(39,117,13,0.15);
+	border: 2px solid #f0e7a1;
+}
+
+/* TEXTO TIMELINE */
+.home-timeline-text{
+	flex: 1;
+	
+}
+
+.home-timeline-text h2{
+	text-align: center;
+	margin-bottom: 20px;
+	color: #1f4a2d;
+}
+
+.home-timeline-text p{
+	background: white;
+	border: 2px solid #27750d;
+	padding: 12px;
+	margin-bottom: 10px;
+	border-radius: 12px;
+	transition: 0.2s;
+}
+
+.home-timeline-text p:hover{
+	transform: scale(1.02);
+}
+
+/* IMAGEM MAIS “PRESENTE” */
+.home-image{
+	width: 48%;
+	max-width: 480px;
+	border-radius: 25px;
+	border: 3px solid #27750d;
+	object-fit: cover;
+	opacity: 0.85;
+	transition: 400ms;
+	box-shadow:
+		0 15px 40px rgba(0,0,0,0.18),
+		-3px -3px 8px rgba(255,255,150,0.3);
+	filter: drop-shadow(0 8px 15px rgba(0,0,0,0.25));
+	margin-top: 105px; /* desce a imagem */
+}
+
+/* RESPONSIVO SIMPLES */
+@media(max-width: 900px){
+	.home-timeline{
+		flex-direction: column;
+	}
+
+	.home-image{
+		width: 100%;
+	}
+}
+/* FASES PARTE*/
+
+
+.fases{
+	width: 95%;
+	margin: 0 auto;
+	padding: 50px 0;
+	display: grid !important;
+	grid-template-columns: 1fr 1fr 1fr;
+	gap: 25px;
+	align-items: start;
+}
+
+
+.fases li{
+	width: 100%;
+	background: #b6ff9c;
+	padding: 20px;
+	border-radius: 15px;
+	list-style: none;
+	text-align: center;
+	display: block;
+	border: 3px solid transparent;
+	transition: 0.3s;
+}
+
+.fases li:hover {
+	transform: scale(1.03);
+	border-color: #27750d;
+	box-shadow: 0 0 20px rgba(199, 140, 25, 0.4);
+}
+
+.fases li:active {
+	border-color: #e5fa5c;
+}
+
+.fases li:hover h2{
+	font-size: 34px;
+}
+
+.fases h2{
+	font-size: 30px;
+	font-weight: bold;
+	color: black;
+}
+
+.fase-descricao {
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.fase-detalhe {
+	font-size: 22px;
+	font-weight: bold;
+	margin-top: 10px;
+}
+
+.fases img{
+	width: 100%;
+	height: 220px;
+	object-fit: contain;
+	border-radius: 10px;
+	background: white;
+}
+
+*{
+	box-sizing: border-box;
+}
+
+/* CONTATOS */
+
+.contato{
+	padding: 50px 0;
+}
+
+.caixa-contato{
+	width: 70%;
+	margin: 0 auto;
+	padding: 40px;
+	background: #b6ff9c;
+	border-radius: 25px;
+	border: 3px solid #27750d;
+	box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+.titulo-contato{
+	text-align: center;
+	font-size: 45px;
+	color: #265732;
+	margin-bottom: 15px;
+}
+
+.texto-contato{
+	text-align: center;
+	font-size: 28px;
+	color: #1d4d28;
+	margin-bottom: 35px;
+}
+
+form label{
+	display: block;
+	margin-top: 20px;
+	margin-bottom: 10px;
+	font-size: 28px;
+	font-weight: bold;
+	color: #265732;
+}
+
+.input-padrao{
+	width: 100%;
+	padding: 15px;
+	border-radius: 15px;
+	border: 2px solid #27750d;
+	background: #f8fff1;
+	font-size: 24px;
+	font-family: "Indie Flower", cursive;
+	transition: 0.3s;
+}
+
+.input-padrao:focus{
+	outline: none;
+	border-color: darkgreen;
+	box-shadow: 0 0 10px rgba(39,117,13,0.4);
+}
+
+.textarea{
+	height: 180px;
+	resize: none;
+}
+
+.campo-opcoes{
+	margin-top: 30px;
+	padding: 20px;
+	border-radius: 20px;
+	border: 2px dashed #27750d;
+	background: #f6ffe9;
+}
+
+.campo-opcoes legend{
+	font-size: 30px;
+	font-weight: bold;
+	color: #265732;
+	padding: 0 10px;
+}
+
+.opcoes{
+	display: block;
+	margin-top: 15px;
+	font-size: 25px;
+	color: #1d4d28;
+}
+
+.select-horario{
+	width: 100%;
+	padding: 12px;
+	margin-top: 15px;
+	border-radius: 15px;
+	border: 2px solid #27750d;
+	background: white;
+	font-size: 24px;
+	font-family: "Indie Flower", cursive;
+}
+
+.checkbox{
+	display: block;
+	margin-top: 30px;
+	font-size: 24px;
+	color: #265732;
+}
+
+.enviar{
+	width: 100%;
+	margin-top: 35px;
+	padding: 18px;
+	border: none;
+	border-radius: 20px;
+	background: #265732;
+	color: lightgreen;
+	font-size: 30px;
+	font-weight: bold;
+	font-family: "Indie Flower", cursive;
+	cursor: pointer;
+	transition: 0.4s;
+}
+
+.enviar:hover{
+	background: darkgreen;
+	transform: scale(1.03);
+	box-shadow: 0 0 15px rgba(0,100,0,0.4);
+}
+
+/* DESENVOLVIMENTO */
+/* VIDEO */
+
+.video-calopsita{
+	background: lightgreen;
+	width: 90%;
+	margin: 40px auto;
+	padding: 30px;
+	border-radius: 20px;
+	text-align: center;
+}
+
+.video-container{
+	position: relative;
+	width: 80%;
+	margin: 0 auto;
+}
+
+.video-container iframe{
+	width: 100%;
+	height: 500px;
+	border-radius: 15px;
+	border: 4px solid #27750d;
+}
+
+.creditos-video{
+	font-size: 22px;
+	margin-top: 20px;
+	color: #265732;
+}
+
+/* NASCIMENTO */
+
+.nascimento{
+	width: 90%;
+	margin: 50px auto;
+}
+
+.topico-nascimento{
+	background: #b6ff9c;
+	border: 3px solid #27750d;
+	border-radius: 20px;
+	margin-bottom: 20px;
+	overflow: hidden;
+	transition: 0.3s;
+}
+
+.topico-nascimento:hover{
+	box-shadow: 0 0 20px rgba(39,117,13,0.3);
+}
+
+.topico-nascimento summary{
+	list-style: none;
+	cursor: pointer;
+	padding: 25px;
+	font-size: 35px;
+	font-weight: bold;
+	color: #265732;
+	transition: 0.3s;
+}
+
+.topico-nascimento summary:hover{
+	background: #9de88a;
+}
+
+.topico-nascimento[open] summary{
+	background: #8ce576;
+}
+
+.conteudo-topico{
+	padding: 25px 35px;
+	background: #f8fff1;
+}
+
+.conteudo-topico p{
+	text-align: left;
+	font-size: 24px;
+	line-height: 1.5;
+	color: #265732;
+}
+
+.aviso-clique{
+	width: 90%;
+	margin: 20px auto;
+	background: #b6ff9c;
+	border: 3px dashed #27750d;
+	border-radius: 20px;
+	padding: 15px;
+	text-align: center;
+}
+
+.aviso-clique p{
+	font-size: 28px;
+	font-weight: bold;
+	color: #265732;
+}
+
+.imagem-topico{
+	display: block;
+	width: 80%;
+	max-width: 700px;
+	margin: 25px auto;
+	border-radius: 20px;
+	border: 3px solid #27750d;
+	box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+/* ALIMENTAÇÃO */
+
+.alimentacao{
+	width: 90%;
+	margin: 50px auto;
+}
+
+.topico-alimentacao{
+	background: #fff9d6;
+	border: 3px solid #c7b25d;
+	border-radius: 20px;
+	margin-bottom: 25px;
+	overflow: hidden;
+	transition: 0.3s;
+}
+
+.topico-alimentacao:hover{
+	transform: scale(1.01);
+	box-shadow: 0 0 20px rgba(199,178,93,0.4);
+}
+
+.topico-alimentacao summary{
+	list-style: none;
+	cursor: pointer;
+	padding: 30px;
+	font-size: 38px;
+	font-weight: bold;
+	color: #8a6a00;
+	background: #fff2b2;
+	transition: 0.3s;
+}
+
+.topico-alimentacao summary:hover{
+	background: #ffe98c;
+}
+
+.topico-alimentacao[open] summary{
+	background: #ffe169;
+}
+
+.dica{
+	background: #e8ffd8;
+	border: 3px solid #27750d;
+	border-radius: 15px;
+	padding: 20px;
+	margin: 20px 0;
+}
+
+.alerta{
+	background: #ffd9d9;
+	border: 3px solid #d62828;
+	border-radius: 15px;
+	padding: 20px;
+	margin: 20px 0;
+}
+
+.dica h3,
+.alerta h3{
+	margin-top: 0;
+	font-size: 32px;
+}
+
+.dica ul,
+.alerta ul{
+	font-size: 24px;
+}
+
+.tabela-alimentacao{
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 20px;
+	font-size: 24px;
+	background: white;
+}
+
+.tabela-alimentacao th{
+	background: #265732;
+	color: white;
+	padding: 15px;
+}
+
+.tabela-alimentacao td{
+	padding: 15px;
+	border: 2px solid #c7b25d;
+	text-align: center;
+}
+
+.marcas-papinha{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	margin: 30px 0;
+	justify-content: center;
+}
+
+.marca{
+	width: 250px;
+	background: #fffef3;
+	border: 2px solid #27750d;
+	border-radius: 20px;
+	padding: 15px;
+	text-align: center;
+}
+
+.marca img{
+	width: 100%;
+	height: 180px;
+	object-fit: contain;
+	margin-bottom: 10px;
+}
+
+.marca h4{
+	font-size: 28px;
+	color: #265732;
+	margin-bottom: 10px;
+}
+
+.marca p{
+	font-size: 20px;
+	text-align: center;
+	color: #265732;
+}
+
+.subtitulo-alimentacao{
+	font-size: 35px;
+	color: #265732;
+	text-align: center;
+	margin: 35px 0 20px;
+}
+
+.alerta{
+	background: #fff8d6;
+	border: 3px solid #e0b400;
+	border-radius: 20px;
+	padding: 20px;
+	margin-top: 30px;
+}
+
+.alerta-vermelho{
+	background: #ffe3e3;
+	border: 3px solid #d93c3c;
+	border-radius: 20px;
+	padding: 20px;
+	margin-top: 30px;
+}
+
+.alerta h3,
+.alerta-vermelho h3{
+	margin-bottom: 15px;
+	color: #265732;
+}
+
+.alerta ul,
+.alerta-vermelho ul{
+	font-size: 24px;
+	line-height: 1.8;
+}
+
+.higiene{
+	margin-top: 30px;
+	padding: 25px;
+	background: #e9fff0;
+	border: 3px dashed #27750d;
+	border-radius: 20px;
+}
+
+.higiene h3{
+	color: #265732;
+	margin-bottom: 15px;
+}
+
+.higiene p{
+	text-align: left;
+	font-size: 24px;
+	line-height: 1.6;
+	color: #265732;
+}
+
+/* CUIDADOS */
+
+.texto-introducao{
+	width: 85%;
+	margin: 0 auto 35px auto;
+	text-align: center;
+	font-size: 28px;
+	color: #265732;
+	line-height: 1.5;
+}
+
+.topico-alimentacao .conteudo-topico ul{
+	font-size: 24px;
+	line-height: 1.8;
+	color: #265732;
+}
+
+.texto-destaque{
+	font-weight: bold;
+	color: #1b5e20;
+}
+
+.texto-perigo{
+	font-weight: bold;
+	color: #c62828;
+}
+
+.texto-importante{
+	font-size: 26px;
+	font-weight: bold;
+	color: #8a6a00;
+}
+
+.lista-cuidados li{
+	margin-bottom: 10px;
+	line-height: 1.6;
+}
+
+/* CELULAR */
+
+@media (max-width: 1400px){
+
+	.naveg a{
+		font-size: 20px;
+		padding: 4px 8px;
+	}
+
+	.titulo-principal{
+		font-size: 40px;
+	}
+}
+
+@media (max-width: 1200px){
+
+	.naveg a{
+		font-size: 16px;
+		padding: 3px 6px;
+	}
+
+	.titulo-principal{
+		font-size: 32px;
+	}
+}
+@media (max-width: 768px) {
+
+    /* 1. RESET DE TEXTOS E CORPO */
+    body {
+        font-size: 20px; /* Diminui o texto base que era 30px (muito gigante para celular) */
+    }
+
+    .home-title {
+        font-size: 32px; /* Ajusta o título principal */
+        padding: 15px;
+    }
+
+    .titulo-principal {
+        white-space: normal; /* Permite que o título quebre linha no celular se necessário */
+        font-size: 28px;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    /* 2. CABEÇALHO E MENU (Estilo Botões Compactos) */
+    .home-header {
+		flex-direction: row; /* Mantém o título de um lado e o botão do outro */
+		justify-content: space-between;
+		align-items: center;
+		padding: 15px 20px;
+		position: relative;
+	}
+
+	.titulo-principal {
+		font-size: 28px;
+		white-space: nowrap;
+	}
+
+	.menu-icon {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		width: 30px;
+		height: 20px;
+		cursor: pointer;
+		z-index: 1001; /* Garante que fique acima de tudo */
+	}
+
+	/* Desenha as 3 linhas do botão usando a cor verde do seu tema */
+	.menu-icon span {
+		display: block;
+		height: 4px;
+		width: 100%;
+		background-color: lightgreen; /* Cor que destaca bem no fundo escuro #265732 */
+		border-radius: 2px;
+		transition: 0.3s;
+	}
+
+	/* ESCONDE O MENU POR PADRÃO NO CELULAR */
+	.naveg ul {
+		display: none; 
+		flex-direction: column;
+		align-items: center;
+		gap: 10px;
+		padding: 20px 0;
+		margin: 0;
+		
+		/* Faz o menu abrir como uma "cortina" flutuante logo abaixo do header */
+		position: absolute;
+		top: 100%;
+		left: 0;
+		width: 100%;
+		background: #265732;
+		z-index: 1000;
+		box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+	}
+	.naveg {
+	    width: 100%;
+	}
+
+	/* Transforma a lista em um Flexbox limpo */
+
+
+	#menu-toggle:checked ~ ul {
+		display: flex;
+	}
+
+	/* Mantém o input do checkbox escondido */
+	#menu-toggle {
+		display: none;
+	}
+
+	/* Ajuste dos botões no celular */
+	.naveg li {
+		display: block;
+		width: 85%;
+		max-width: 280px;
+	}
+
+	.naveg a {
+		font-size: 18px;
+		padding: 12px 15px;
+		display: block;
+		text-align: center;
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	/* --- AJUSTE COMPACTO DO SUBMENU --- */
+	.dropdown:hover .submenu {
+		display: block;
+	}
+
+	.submenu {
+		position: static;
+		display: block;
+		width: 100%;
+		background: rgba(255, 255, 255, 0.15); /* Fundo sutil para destacar o submenu */
+		border: 1px solid rgba(255, 255, 255, 0.3);
+		border-radius: 12px;
+		padding: 5px 10px 10px 10px;
+		margin-top: 5px;
+		box-sizing: border-box;
+	}
+
+	.submenu li {
+		width: 100%;
+		margin: 8px 0 0 0;
+	}
+
+	.submenu a {
+		background-color: #f8fff1 !important;
+		color: #265732 !important;
+		font-size: 16px;
+		padding: 8px;
+	}
+
+    /* 3. HOME HERO, CARDS E IMAGENS */
+    .home-hero, .home-card, .home-timeline {
+        width: 95%;
+        padding: 20px;
+        margin: 15px auto;
+        flex-direction: column; /* Força tudo a empilhar */
+    }
+
+    .home-hero h2, .home-card h2, .home-timeline-text h2 {
+        font-size: 28px;
+    }
+
+    .home-card ul {
+        font-size: 18px;
+        padding-left: 15px;
+    }
+
+    .home-image {
+        width: 100%;
+        max-width: 100%;
+        margin-top: 20px; /* Remove aquele recuo de 105px que jogava a imagem lá para baixo */
+    }
+
+    /* 4. SEÇÃO FASES (O maior vilão do Grid) */
+    .fases {
+        grid-template-columns: 1fr !important; /* Muda de 3 colunas para 1 coluna */
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .fases h2 {
+        font-size: 24px;
+    }
+
+    .fases img {
+        height: 180px; /* Reduz um pouco a altura da imagem nas caixas */
+    }
+
+    /* 5. FORMULÁRIO DE CONTATO */
+    .caixa-contato {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .titulo-contato {
+        font-size: 32px;
+    }
+
+    .texto-contato {
+        font-size: 20px;
+    }
+
+    form label, .campo-opcoes legend {
+        font-size: 22px;
+    }
+
+    .input-padrao, .select-horario, .enviar {
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    .opcoes, .checkbox {
+        font-size: 18px;
+    }
+
+    /* 6. VÍDEOS E ELEMENTOS DE EXPANDIR (DETAILS/SUMMARY) */
+    .video-calopsita {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .video-container {
+        width: 100%;
+    }
+
+    .video-container iframe {
+        height: 250px; /* Reduz a altura do YouTube para não cortar na tela */
+    }
+
+    .topico-nascimento summary, .topico-alimentacao summary {
+        font-size: 24px; /* Diminui o texto gigante dos títulos clicáveis */
+        padding: 15px;
+    }
+
+    .conteudo-topico {
+        padding: 15px;
+    }
+
+    .conteudo-topico p, .dica ul, .alerta ul, .alerta-vermelho ul, .higiene p, .texto-introducao {
+        font-size: 18px;
+    }
+
+    /* 7. TABELAS E MARCAS DE PAPINHA */
+    .tabela-alimentacao {
+        font-size: 16px; /* Letra menor para a tabela não estourar para os lados */
+    }
+
+    .tabela-alimentacao th, .tabela-alimentacao td {
+        padding: 8px;
+    }
+
+    .marcas-papinha {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .marca {
+        width: 100%;
+        max-width: 280px;
+    }
+}

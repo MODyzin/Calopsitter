@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Contatos</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+	<header>
+	<section class="home-header">
+		<h1 class="titulo-principal">Calopsitter</h1>
+		<nav class="naveg">
+			<input type="checkbox" id="menu-toggle">
+			
+				<label for="menu-toggle" class="menu-icon">
+					<span></span>
+					<span></span>
+					<span></span>
+				</label>
+
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="chocando.html">Chocando</a></li>
+					<li><a href="nascimento.html">Nascimento</a></li>
+					<li class="dropdown">
+						<a href="#">Alimentação/Cuidados ▼</a>
+						<ul class="submenu">
+							<li><a href="alimentacao.html">Alimentação</a></li>
+							<li><a href="cuidados.html">Cuidados</a></li>
+						</ul>
+					</li>
+					<li><a href="desenvolvimento.html">Desenvolvimento</a></li>
+					<li><a href="contatos.html">Contatos</a></li>
+				</ul>
+		</nav>
+	</section>
+	</header>
+
+	<main class="contato">
+
+		<section class="caixa-contato">
+
+			<h2 class="titulo-contato">
+				Entre em contato com a Calopsitter 🐥
+			</h2>
+
+			<p class="texto-contato">
+				Tem dúvidas sobre cuidados, alimentação ou desenvolvimento das calopsitas?
+				Mande sua mensagem 💚
+			</p>
+
+			<form>
+
+				<label for="nome">Nome</label>
+				<input type="text" id="nome" class="input-padrao" required>
+
+				<label for="email">Email</label>
+				<input type="email" id="email" class="input-padrao"
+					placeholder="seuemail@gmail.com" required>
+
+				<label for="telefone">Telefone</label>
+				<input type="tel" id="telefone" class="input-padrao"
+					placeholder="(00) 00000-0000">
+
+				<label for="mensagem">Mensagem</label>
+
+				<textarea id="mensagem"
+					class="input-padrao textarea"
+					required></textarea>
+
+				<fieldset class="campo-opcoes">
+
+					<legend>
+						Como prefere receber nosso contato? 🐣
+					</legend>
+
+					<label class="opcao">
+						<input type="radio" name="contato" checked>
+						WhatsApp
+					</label>
+
+					<label class="opcao">
+						<input type="radio" name="contato">
+						Email
+					</label>
+
+					<label class="opcoes">
+						<input type="radio" name="contato">
+						Telefone
+					</label>
+
+				</fieldset>
+
+				<fieldset class="campo-opcoes">
+
+					<legend>
+						Qual horário prefere ser atendido? ⏰
+					</legend>
+
+					<select class="select-horario">
+
+						<option>Manhã</option>
+						<option>Tarde</option>
+						<option>Noite</option>
+
+					</select>
+
+				</fieldset>
+
+				<label class="checkbox">
+
+					<input type="checkbox">
+
+					Quero receber novidades sobre calopsitas 💌
+
+				</label>
+
+				<input type="submit"
+					value="Enviar mensagem ✨"
+					class="enviar">
+
+			</form>
+
+		</section>
+
+	</main>
+
+	<footer>
+			<p class="copyright"> &copy;Copyright Calopsitter - 2026</p>
+	</footer>
+
+</body>
+
+</html>
